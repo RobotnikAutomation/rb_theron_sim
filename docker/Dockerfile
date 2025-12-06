@@ -82,6 +82,7 @@ RUN apt-get update \
 		ros-noetic-rosbridge-server \
 		ros-noetic-moveit-simple-controller-manager \
 		ros-noetic-joint-state-publisher-gui \
+		ros-noetic-tf2-sensor-msgs \
 	&& apt-get clean -q -y \
 	&& apt-get autoremove -q -y \
 	&& rm -rf /var/lib/apt/lists/*
